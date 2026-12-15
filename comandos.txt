@@ -3,4 +3,8 @@ grep -i "agujero" anillo.txt
 grep "anillo" anillo.txt
 grep -vni "anillo" anillo.txt
 grep  "^Frodo" anillo.txt
-grep *Mordor anillo.txt
+grep "Mordor\.$" anillo.txt
+grep "ue\>" anillo.txt 
+grep -w -B 2 "elfo" anillo.txt
+grep -i -A 1 "compañía" anillo.txt
+grep -w "Gandalf" anillo.txt | grep -w "Gris" anillo.txt
