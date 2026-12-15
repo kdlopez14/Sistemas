@@ -1,0 +1,6 @@
+grep "agujero" anillo.txt
+grep -i "agujero" anillo.txt 
+grep "anillo" anillo.txt
+grep -vni "anillo" anillo.txt
+grep  "^Frodo" anillo.txt
+grep *Mordor anillo.txt
